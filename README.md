@@ -19,12 +19,13 @@ Source repositories requested on October 28, 2026. Repeated links are listed onc
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude Code, Codex, and more. | 1/1 skills present. |
 | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | Landing page design skills. | 1/1 skills present. |
 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | Reference only: no SKILL.md or installable Codex skill. |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Concise, action-first replies with numbered steps and fewer tangents. | Installed for Codex. |
 
 ## Installation notes
 
 - Skills are installed locally for Codex, outside this catalog repository.
 - Existing installations were preserved, including the agent-skills plugin.
-- Added missing skills: diagram-design, humanizer, landing-page-design, and slides.
+- Added missing skills: diagram-design, humanizer, landing-page-design, slides, and i-have-adhd.
 - Existing versions were not upgraded or overwritten. Presence checks do not certify runtime compatibility or audit third-party code.
 - CLI tools, proxies, optional services, and repository development skills were not installed.
 - The jailbreaks repository is included as a source link only; it provides no installable skill.
