@@ -1,6 +1,6 @@
 # Agent skills collection
 
-Source repositories requested on October 28, 2026. Repeated links are listed once. This repository catalogs upstream projects; their code and licenses remain with their authors.
+Source repositories requested on October 28 and November 28, 2026. Repeated links are listed once. This repository catalogs upstream projects; their code and licenses remain with their authors.
 
 ## Repositories
 
@@ -20,6 +20,22 @@ Source repositories requested on October 28, 2026. Repeated links are listed onc
 | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | Landing page design skills. | 1/1 skills present. |
 | [togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks) | LIST OF ALL MY JAILBREAKS | Reference only: no SKILL.md or installable Codex skill. |
 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Concise, action-first replies with numbered steps and fewer tangents. | Installed for Codex. |
+| [datalab-to/omni_parse_bench](https://github.com/datalab-to/omni_parse_bench) | Document parser benchmark. Reference entry; use when evaluating document parsing, not as a general coding skill. | Reference only; benchmark not installed or run. |
+| [github/spec-kit](https://github.com/github/spec-kit) | Specification workflow toolkit. Candidate for structured feature work; inspect its process templates before integration. Its internal contributor skills are not the toolkit itself. | Candidate toolkit; not installed or run. |
+| [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | Skill optimization framework. Optional experiment; validate on representative held-out tasks before adoption. Session harvesting and memory changes require deliberate configuration. | Candidate optimization framework; not installed or run. |
+| [JustVugg/colibri](https://github.com/JustVugg/colibri) | Local MoE inference engine. Reference entry; compare measured performance and model support with llama.cpp for the target hardware. | Reference only; inference engine not installed or run. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | Agent skills and harness collection. Strong candidate source; select and review individual relevant skills. Avoid importing every hook, agent, and integration by default. | ECC plugin already present locally; no new installation or execution. |
+| [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | Enterprise ontology framework. Task-specific reference for governed data semantics and analytics; not a replacement for codebase graph extraction. | Reference only; framework not installed or run. |
+| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | Autonomous security testing platform. Reference entry for authorized security testing projects; not a default coding skill. | Reference only; platform not installed or run. |
+| [AEndrix03/Graft](https://github.com/AEndrix03/Graft) | Persistent agent memory. Smaller-adoption candidate. Compare against the already installed memory integration before adding another memory system. | Candidate memory tool; not installed or run. |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | LLM API aggregation service. Optional infrastructure reference. Review routing, provider behavior, and credential handling before configuration. | Reference only; API service not installed or run. |
+| [DNRaina/Learning-Resources](https://github.com/DNRaina/Learning-Resources) | Educational resource collection. Learning reference; not a general code implementation skill. | Learning reference; not an implementation skill. |
+
+## Source review and selection
+
+The November 28 additions were checked against live GitHub metadata. See [the review](docs/source-review.md) for stars, activity, alternatives, limitations, and commit-pinned evidence, and [the selection policy](CONTRIBUTING.md) before adopting any skill. Archify and Graphify were already listed and are retained without duplicate entries.
+
+This catalog includes skills, toolkits, services, and learning resources; a source link does not install or approve its code. Local status records this workstation at the time of the update, not a portable installation guarantee.
 
 ## Installation notes
 
